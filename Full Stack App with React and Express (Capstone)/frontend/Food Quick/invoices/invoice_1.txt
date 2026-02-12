@@ -1,0 +1,17 @@
+Order number 1
+Customer: PP Sithole
+Email: philisiwed@yahoo.com
+Phone number: 0724190280
+Location: Cape Town
+
+You have ordered the following from Debonairs in Cape Town:
+1 x Margherita Pizza (R89.90)
+
+Total: R89.90
+
+John Krill is nearest to the restaurant and so he will be delivering your order
+to you at:
+105 DAMMANN STREET
+GLENCOE
+
+If you need to contact the restaurant, their number is 021 123 4567.
